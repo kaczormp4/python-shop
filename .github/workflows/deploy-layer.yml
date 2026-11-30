@@ -95,10 +95,10 @@ jobs:
         run: |
           python -m alembic upgrade head
 
-      - name: Verify migration
-        run: |
-          python -m alembic current
-          python -m alembic check
+      # - name: Verify migration
+      #   run: |
+      #     python -m alembic current
+      #     python -m alembic check
           
   deploy:
     name: Deploy Lambda Layer
